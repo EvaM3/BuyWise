@@ -1,13 +1,13 @@
 //
-//  BuyWiseUITestsLaunchTests.swift
-//  BuyWiseUITests
+//  BuyWiseUITestLaunchTests.swift
+//  BuyWiseUITest
 //
-//  Created by Eva Sira Madarasz on 20/02/2026.
+//  Created by Eva Sira Madarasz on 25/02/2026.
 //
 
 import XCTest
 
-final class BuyWiseUITestsLaunchTests: XCTestCase {
+final class BuyWiseUITestLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

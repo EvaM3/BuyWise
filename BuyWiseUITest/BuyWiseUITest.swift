@@ -1,13 +1,13 @@
 //
-//  BuyWiseUITests.swift
-//  BuyWiseUITests
+//  BuyWiseUITest.swift
+//  BuyWiseUITest
 //
-//  Created by Eva Sira Madarasz on 20/02/2026.
+//  Created by Eva Sira Madarasz on 25/02/2026.
 //
 
 import XCTest
 
-final class BuyWiseUITests: XCTestCase {
+final class BuyWiseUITest: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.
